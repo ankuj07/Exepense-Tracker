@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --green: #00c851;
+  --red: #ff4444;
+  --dark: #1c1c1c;
+  --light: #ffffff;
+  --gradient: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--gradient);
+  color: var(--light);
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+
+.box {
+  background: #08100fc7;
+  padding: 25px; /* slightly adjusted padding */
+  width: 500px;
+  max-width: 95vw;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  height: 800px; 
+}
+
+h1{
+  color: aqua;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+.balance {
+  margin: 20px 0;
+}
+
+.transaction_container {
+  margin-top: 20px;
+}
+
+
+.transaction {
+  display: flex;
+  background: var(--light);
+  color: #000;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.transaction img {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.transaction .left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.transaction .status {
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: white;
+}
+
+.credit {
+  background-color: var(--green);
+}
+
+.debit {
+  background-color: var(--red);
+}
+
+.transaction_form {
+  margin-top: 30px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  color: black;
+}
+
+.inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.form_control {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.buttons_container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#earnBtn {
+  background-color: var(--green);
+}
+
+#expBtn {
+  background-color: var(--red);
+}
