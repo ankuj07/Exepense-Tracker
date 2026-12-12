@@ -1,23 +1,27 @@
-💰 Expense Tracker – Real-time Income & Expense Manager :-
+# Expense Tracker
 
-A modern and responsive web application built using HTML, CSS, and JavaScript to keep track of your daily income 💵 and expenses 💸 in real time.
-With this app, managing finances becomes super easy — just add, edit ✏️, or delete ❌ transactions and watch your balance update instantly ⚡.
+A small browser based app for recording income and expenses and seeing the running balance update.
 
-🚀 Features :-
+[**Open the live demo ↗**](https://exepensetrackers.netlify.app/) · [View the source files](https://github.com/ankuj07/Exepense-Tracker/tree/main)
 
-➕ Add Transactions – Keep track of every income & expense.
-✏️ Edit Transactions – Update any entry with ease.
-❌ Delete Transactions – Remove unwanted records.
-📊 Real-time Balance Updates – Instantly calculates income, expense & balance.
-📱 Fully Responsive UI – Works seamlessly on mobile, tablet & desktop.
-🌐 Deployed on GitHub Pages – Access anytime, anywhere.
+## What it does
 
-🛠️ Tech Stack :-
+- Add an income or expense entry with a description and amount.
+- Recalculate the balance as entries are added.
+- Show a simple icon based on words in the description.
 
-HTML5 – Structure the app
-CSS3 – Styling & responsiveness
-JavaScript (ES6) – Core functionality & logic
+## Built with
 
-🎯 Why I Built This :-
+HTML · CSS · JavaScript
 
-To practice DOM manipulation, event handling, and localStorage integration while building something practical that helps in personal finance management.
+## Run it locally
+
+1. Clone this repository.
+2. Open the `Exepense Tracker Using HTML ,CSS & JS` folder.
+3. Open `index.html` in a browser.
+
+No build step or backend is required.
+
+## Current scope
+
+Entries are kept in memory while the page is open, so refreshing clears them. Editing, deleting, and persistent storage are not implemented yet.
